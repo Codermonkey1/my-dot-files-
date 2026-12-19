@@ -1,0 +1,11 @@
+.config/hypr	hyprland/.config/hypr
+.config/quickshell	quickshell/.config/quickshell
+.config/kitty	kitty/.config/kitty
+.config/nvim	nvim/.config/nvim
+.config/fastfetch	fastfetch/.config/fastfetch
+.config/gtk-3.0	theming/.config/gtk-3.0
+.config/gtk-4.0	theming/.config/gtk-4.0
+.config/qt5ct	theming/.config/qt5ct
+.config/qt6ct	theming/.config/qt6ct
+.config/matugen/config.toml	.data/matugen/config.toml
+.zshrc	zsh/.zshrc

@@ -1,0 +1,6 @@
+*.bak
+*.log
+.env*
+*.key
+*.pem
+.qmlls.ini

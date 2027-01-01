@@ -1,0 +1,484 @@
+{
+  "general": {
+    "language": "auto"
+  },
+  "system": {
+    "editor": "nvim",
+    "aurHelper": "yay",
+    "stow": [
+      "hyprland",
+      "quickshell",
+      "kitty",
+      "nvim",
+      "zsh",
+      "tmux",
+      "local",
+      "fastfetch",
+      "kde",
+      "theming"
+    ]
+  },
+  "apps": {
+    "terminal": {
+      "command": "kitty",
+      "desktop": "kitty"
+    },
+    "fileManager": {
+      "command": "dolphin",
+      "desktop": "org.kde.dolphin"
+    },
+    "browser": {
+      "command": "/usr/lib/firefox/firefox",
+      "desktop": "firefox"
+    }
+  },
+  "autostart": {
+    "apps": []
+  },
+  "keyboard": {
+    "devices": []
+  },
+  "touchpad": {
+    "enabled": true,
+    "names": [
+      "syna2ba6:00-06cb:cefe-touchpad",
+      "elan07fb:00-04f3:321a-touchpad",
+      "dell0816:00-044e:120a-touchpad",
+      "synps/2-synaptics-touchpad"
+    ]
+  },
+  "theme": {
+    "name": "mono",
+    "mode": "preset",
+    "scheme": "dark"
+  },
+  "wallpaper": {
+    "current": "",
+    "dynamic": true,
+    "favorites": [],
+    "pickerPosition": "bottom",
+    "pickerFilter": "all",
+    "transition": "random",
+    "transitionSpeed": "fast",
+    "pauseCovered": true,
+    "pauseLocked": true,
+    "pauseOnBattery": null,
+    "videoFps": 0
+  },
+  "nightLight": {
+    "enabled": false,
+    "intensity": 1
+  },
+  "bar": {
+    "keyboardLayout": "auto",
+    "autoHide": false,
+    "height": 33,
+    "style": "islands",
+    "position": "top",
+    "margin": 8,
+    "attachPopups": true,
+    "centerStyle": "clock",
+    "showMedia": true,
+    "showSystem": false,
+    "showWeather": false,
+    "showNotifications": true,
+    "launcher": {
+      "style": "logo",
+      "icon": "distro",
+      "animate": true,
+      "rightClick": "actions",
+      "middleClick": "clipboard"
+    },
+    "workspaces": {
+      "style": "icons",
+      "count": 5,
+      "hideEmpty": true,
+      "scroll": true
+    },
+    "tray": {
+      "style": "drawer",
+      "open": false,
+      "pinned": [],
+      "hidden": [],
+      "order": [],
+      "attention": true,
+      "monochrome": false,
+      "tooltips": true
+    },
+    "quickSettings": {
+      "style": "icons",
+      "batteryPercent": true,
+      "indicators": {
+        "network": true,
+        "bluetooth": true,
+        "volume": true,
+        "mic": true,
+        "battery": true
+      }
+    }
+  },
+  "clipboard": {
+    "storeImages": true,
+    "maxItems": 750
+  },
+  "launcher": {
+    "favorites": [],
+    "hidden": [],
+    "usage": [
+      {
+        "id": "com.microsoft.VSCode",
+        "count": 4,
+        "last": 1798742268949
+      },
+      {
+        "id": "com.github.wwmm.easyeffects",
+        "count": 6,
+        "last": 1798739728690
+      },
+      {
+        "id": "org.kde.kamoso",
+        "count": 2,
+        "last": 1798667170390
+      },
+      {
+        "id": "firefox",
+        "count": 116,
+        "last": 1798630973252
+      },
+      {
+        "id": "org.kde.kcalc",
+        "count": 7,
+        "last": 1798570581984
+      },
+      {
+        "id": "zen",
+        "count": 2,
+        "last": 1798482711321
+      },
+      {
+        "id": "org.kde.dolphin",
+        "count": 14,
+        "last": 1798223163679
+      },
+      {
+        "id": "appimagekit-joplin",
+        "count": 1,
+        "last": 1798206143503
+      },
+      {
+        "id": "org.kde.discover",
+        "count": 2,
+        "last": 1798204771643
+      },
+      {
+        "id": "com.github.th-ch.youtube-music",
+        "count": 4,
+        "last": 1798051175469
+      },
+      {
+        "id": "org.neovim.nvim",
+        "count": 1,
+        "last": 1798021646238
+      },
+      {
+        "id": "winetricks",
+        "count": 1,
+        "last": 1797871534389
+      },
+      {
+        "id": "assistant",
+        "count": 1,
+        "last": 1797871483835
+      },
+      {
+        "id": "org.pulseaudio.pavucontrol",
+        "count": 10,
+        "last": 1797870106118
+      },
+      {
+        "id": "steam",
+        "count": 13,
+        "last": 1797183646314
+      },
+      {
+        "id": "nvim",
+        "count": 5,
+        "last": 1796390514115
+      },
+      {
+        "id": "kitty",
+        "count": 1,
+        "last": 1796126699903
+      },
+      {
+        "id": "spotify",
+        "count": 4,
+        "last": 1795891185522
+      },
+      {
+        "id": "nwg-look",
+        "count": 1,
+        "last": 1795874098929
+      }
+    ],
+    "showDescriptions": true,
+    "rankByUsage": true,
+    "rows": 7,
+    "style": "spotlight",
+    "position": "bottom",
+    "order": "top"
+  },
+  "cursor": {
+    "theme": "breeze_cursors",
+    "size": 24
+  },
+  "icons": {
+    "theme": "Tela-blue"
+  },
+  "dashboard": {
+    "visualizer": true,
+    "coverBackdrop": true,
+    "lyrics": true,
+    "showGif": true,
+    "gif": "",
+    "hiddenTabs": [],
+    "defaultTab": "overview",
+    "swipeTabs": true,
+    "holidays": "auto"
+  },
+  "opacity": {
+    "background": 0.9
+  },
+  "shadow": {
+    "enabled": true,
+    "strength": 0.8
+  },
+  "geometry": {
+    "radiusSmall": 5,
+    "radius": 10,
+    "radiusLarge": 15,
+    "spacing": 8,
+    "padding": 6
+  },
+  "typography": {
+    "font": "CaskaydiaCove Nerd Font",
+    "sizeSmall": 12,
+    "sizeNormal": 14,
+    "sizeLarge": 16,
+    "iconSmall": 18,
+    "icon": 22,
+    "iconLarge": 28
+  },
+  "animations": {
+    "short": 60,
+    "normal": 120,
+    "long": 250,
+    "themeTransition": true,
+    "themeTransitionLength": "short"
+  },
+  "lock": {
+    "style": "wallpaper",
+    "showStatus": true,
+    "showPower": true,
+    "showMedia": true,
+    "beforeSleep": false
+  },
+  "power": {
+    "style": "farewell",
+    "side": "right",
+    "countdown": 3,
+    "hiddenActions": []
+  },
+  "profile": {
+    "avatar": ""
+  },
+  "notifications": {
+    "width": 350,
+    "imageSize": 40,
+    "timeout": 5000,
+    "spacing": 10,
+    "maxPopups": 4,
+    "dnd": false
+  },
+  "idle": {
+    "caffeine": true,
+    "dpmsEnabled": true,
+    "mediaInhibit": true,
+    "lockTimeout": 600,
+    "dpmsTimeout": 300
+  },
+  "weather": {
+    "city": ""
+  },
+  "hyprland": {
+    "general": {
+      "gaps_in": 5,
+      "gaps_out": 5,
+      "border_size": 2,
+      "layout": "dwindle"
+    },
+    "scrolling": {
+      "column_width": 0.5,
+      "focus_fit_method": 1,
+      "fullscreen_on_one_column": true,
+      "direction": "right"
+    },
+    "decoration": {
+      "rounding": 7,
+      "inactive_opacity": 1,
+      "blur": {
+        "enabled": false,
+        "size": 1,
+        "passes": 1
+      },
+      "shadow": {
+        "enabled": true
+      }
+    },
+    "animations": {
+      "enabled": true
+    },
+    "render": {
+      "cm_auto_hdr": 1
+    },
+    "input": {
+      "sensitivity": 0.1,
+      "force_no_accel": false,
+      "repeat_delay": 250,
+      "repeat_rate": 25,
+      "kb_layout": "us",
+      "kb_variant": "",
+      "kb_options": "",
+      "kb_model": "",
+      "numlock_by_default": false,
+      "touchpad": {
+        "natural_scroll": true,
+        "tap_to_click": true,
+        "disable_while_typing": true
+      }
+    }
+  },
+  "keybinds": {
+    "preset": "both",
+    "overrides": [
+      {
+        "id": "maximize",
+        "keys": "SUPER + slash"
+      }
+    ],
+    "custom": []
+  },
+  "specials": {
+    "list": [
+      {
+        "id": "whatsapp",
+        "name": "WhatsApp",
+        "icon": "󰖣",
+        "color": "success",
+        "command": "lyne whatsapp",
+        "class": "^(chrome-web\\.whatsapp\\.com__-Default)$",
+        "keys": "SUPER + W",
+        "moveKeys": "SUPER + SHIFT + W",
+        "autostart": false
+      },
+      {
+        "id": "music",
+        "name": "Music",
+        "icon": "󰗃",
+        "color": "accent",
+        "command": "youtube-music",
+        "class": "",
+        "keys": "SUPER + M",
+        "moveKeys": "SUPER + SHIFT + M",
+        "autostart": false
+      }
+    ]
+  },
+  "workspaces": {
+    "skipEmpty": false,
+    "wrap": false,
+    "lidOff": false
+  },
+  "monitors": {
+    "rules": [
+      {
+        "output": "eDP-1",
+        "name": "eDP-1",
+        "label": "Built-in display",
+        "disabled": false,
+        "mode": "1920x1080@60",
+        "position": "0x0",
+        "scale": 1,
+        "transform": 0,
+        "mirror": ""
+      }
+    ]
+  },
+  "gpus": {
+    "order": [
+      "0000:00:02.0",
+      "0000:01:00.0"
+    ]
+  },
+  "zen": {
+    "themeBackground": true,
+    "transparent": false
+  },
+  "sddm": {
+    "sync": true,
+    "layout": "center"
+  },
+  "osd": {
+    "style": "card",
+    "position": "center",
+    "monitor": "focused",
+    "timeout": 1500,
+    "trigger": "shortcuts",
+    "interactive": true,
+    "mic": true,
+    "device": true,
+    "layout": true,
+    "tiling": true
+  },
+  "audio": {
+    "maxVolume": 100
+  },
+  "brightness": {
+    "target": "focused",
+    "step": 5,
+    "ddc": true,
+    "pollInterval": 0,
+    "quickSettings": "focused"
+  },
+  "powerProfiles": {
+    "quickSettings": true,
+    "lowBattery": true,
+    "lowBatteryLevel": 20,
+    "onUnplug": true
+  },
+  "screenshot": {
+    "mode": "region",
+    "action": "save",
+    "folder": "",
+    "filename": "Screenshot_%Y-%m-%d_%H-%M-%S",
+    "colorFormat": "hex",
+    "ocrLanguages": [
+      "eng"
+    ],
+    "guides": true,
+    "hints": true,
+    "animations": true,
+    "dim": 60
+  },
+  "settings": {
+    "windowSize": "default"
+  },
+  "welcome": {
+    "pending": false
+  },
+  "update": {
+    "channel": "stable",
+    "notify": true,
+    "notified": ""
+  }
+}

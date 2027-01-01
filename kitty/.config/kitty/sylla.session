@@ -1,0 +1,4 @@
+layout splits
+launch sylla
+focus
+launch --location=hsplit --bias=20 cava
